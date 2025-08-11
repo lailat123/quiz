@@ -1,0 +1,40 @@
+body {
+    front-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: aquamarine;
+}
+h1 {
+    color: black;
+    text-align: center;
+}
+.question {
+    background: green;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: hotpink;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: blueviolet;
+    color: blanchedalmond;
+    border: none;
+    border-radius: 5%;
+    front-size: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background: darkorange;
+}
+input[type="redio"] {
+    margin-right: 10px;
+}
+label {
+    display: block;
+    margin: 8px;
+    cursor: pointer;
+}

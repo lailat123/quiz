@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QUIZ</title>
+    <style>
+      body {
+    front-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: seashell;
+}
+h1 {
+    color: black;
+    text-align: center;
+}
+.question {
+    background: green;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    box-shadow: hotpink;
+}
+button {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    background-color: blueviolet;
+    color: blanchedalmond;
+    border: none;
+    border-radius: 5%;
+    front-size: 10px;
+    cursor: pointer;
+}
+button:hover {
+    background: darkorange;
+}
+input[type="redio"] {
+    margin-right: 10px;
+}
+label {
+    display: block;
+    margin: 8px;
+    cursor: pointer;
+}
+    </style>
+</head>
+<body>
+  <<h1>QUIZ</h1>
+  <form id="quiz form">
+    <div class="Question">
+    <p> 1.Muamala wa kisheria wa kuhalalisha mume na mke kuisgi pamoja </p>
+    <label><input type="redio" name="question1" value="a).Walii"></label>
+     <label><input type="redio" name="question1" value="b).Ndoa"></label>
+      <label><input type="redio" name="question1" value="c).Talaka"></label>
+    </div>
+       <div class="Question">
+        <p> 2. Mtu mwenye mamlaka ya kumuozesha bibi harusi</p>
+        <label><input type="redio" name="question2" value="a).Walii"></label>
+     <label><input type="redio" name="question2" value="b).Walimah"></label>
+      <label><input type="redio" name="question2" value="c).Talaka"></label>
+       </div>
+         <div class="Question">
+          <p> 3. Zawadi anayotoa bwana harusi kwa bibi harusi</p>
+          <label><input type="redio" name="question3" value="a).Talaka"></label>
+     <label><input type="redio" name="question3" value="b).Mahari"></label>
+      <label><input type="redio" name="question3" value="c).Ndoa"></label>
+         </div>
+         <div class="Question">
+          <p> 4. Talaka au kuvunjika kwa ndoa</p>
+          <label><input type="redio" name="question4" value="a).Nikaha"></label>
+     <label><input type="redio" name="question4" value="b).Mahari"></label>
+      <label><input type="redio" name="question4" value="c).Talaka"></label>
+         </div>
+         <button type="submit">finish</button>
+  </form> 
+<script>
+  var form = document.getElementById('quiz form');
+form.onsubmit = function(n) {
+    n.preventDefault();
+    var question1 = document.querySelector('input[name="question1"):checked');
+    var question2 = document.querySelector('input[name="question1"):checked');
+    var question3 = document.querySelector('input[name="question1"):checked');
+    var question4 = document.querySelector('input[name="question1"):checked');
+    var correct answer = {
+        question1:"b" 
+         question2:"a"
+        question3:"b"
+        question4:"c"
+    }
+    console.log("ANSWER OF QUIZ");
+    console.log("1. Muamala wa kisheria" + (question1 ? question1.value : "No choose")+ "| correct: Ndoa (b)");
+    console.log("2. Mtu mwenye mal=mlaka ya kuozesha" + (question2 ? question2.value : "No choose")+ "| correct: Walii (a)"); 
+    console.log("3. Zawadi" + (question3 ? question3.value : "No choose")+ "| correct: Mahari (b)"); 
+     console.log("4. Talaka" + (question4 ? question4.value : "No choose")+ "| correct: Talaka (c)");  
+}
+  </body>
+</script>
+</html>
